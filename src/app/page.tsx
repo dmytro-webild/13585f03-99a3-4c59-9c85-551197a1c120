@@ -2,6 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
+import { Zap, Shield, Award } from "lucide-react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardTwentySix from '@/components/sections/feature/FeatureCardTwentySix';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
@@ -29,21 +30,13 @@ export default function LandingPage() {
       <NavbarStyleFullscreen
       navItems={[
         {
-          name: "About",
-          id: "about",
-        },
+          name: "About",          id: "about"},
         {
-          name: "Services",
-          id: "services",
-        },
+          name: "Services",          id: "services"},
         {
-          name: "Testimonials",
-          id: "testimonials",
-        },
+          name: "Testimonials",          id: "testimonials"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       brandName="Indio Electrical Pro"
     />
@@ -55,11 +48,9 @@ export default function LandingPage() {
       description="Reliable residential, commercial, and industrial electrical services. Expert troubleshooting, installation, and maintenance."
       buttons={[
         {
-          text: "Call Now (209) 243-3832",
-          href: "tel:2092433832",
-        },
+          text: "Call Now (209) 243-3832",          href: "tel:2092433832"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=1"
+      imageSrc="http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg"
       imageAlt="Professional electrician services"
     />
   </div>
@@ -71,15 +62,11 @@ export default function LandingPage() {
       description="Providing top-tier electrical expertise in Indio, CA. From complex industrial projects to routine residential maintenance, we prioritize efficiency and safety using the latest industry tools."
       metrics={[
         {
-          value: "5.0",
-          title: "Customer Rating",
-        },
+          value: "5.0",          title: "Customer Rating"},
         {
-          value: "24/7",
-          title: "Service Mindset",
-        },
+          value: "24/7",          title: "Service Mindset"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=1"
+      imageSrc="http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg"
       imageAlt="Expert electrician team"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
@@ -92,26 +79,14 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Installations",
-          description: "High-quality electrical wiring and appliance installations for homes and offices.",
-          buttonIcon: "Zap",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=2",
-          imageAlt: "professional electrician working on wires",
-        },
+          title: "Installations",          description: "High-quality electrical wiring and appliance installations for homes and offices.",          buttonIcon: Zap,
+          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg",          imageAlt: "professional electrician working on wires"},
         {
-          title: "Troubleshooting",
-          description: "Efficient diagnosis and repair of electrical issues using modern diagnostic tools.",
-          buttonIcon: "Shield",
-          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=2",
-          imageAlt: "experienced electrician expert residential",
-        },
+          title: "Troubleshooting",          description: "Efficient diagnosis and repair of electrical issues using modern diagnostic tools.",          buttonIcon: Shield,
+          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg",          imageAlt: "experienced electrician expert residential"},
         {
-          title: "Maintenance",
-          description: "Scheduled maintenance programs to ensure long-term system efficiency and safety.",
-          buttonIcon: "Award",
-          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg?_wi=1",
-          imageAlt: "electrician tools background industrial",
-        },
+          title: "Maintenance",          description: "Scheduled maintenance programs to ensure long-term system efficiency and safety.",          buttonIcon: Award,
+          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg",          imageAlt: "electrician tools background industrial"},
       ]}
       title="Our Electrical Services"
       description="Comprehensive electrical solutions tailored to your unique requirements."
@@ -125,45 +100,15 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "1",
-          name: "Local Resident",
-          handle: "@indio_client",
-          testimonial: "Excellent service and very thorough work. Highly recommended.",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=3",
-          imageAlt: "professional electrician working on wires",
-        },
+          id: "1",          name: "Local Resident",          handle: "@indio_client",          testimonial: "Excellent service and very thorough work. Highly recommended.",          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg",          imageAlt: "professional electrician working on wires"},
         {
-          id: "2",
-          name: "Commercial Owner",
-          handle: "@local_business",
-          testimonial: "Fast response time and solved our electrical issues immediately. Very professional.",
-          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=3",
-          imageAlt: "experienced electrician expert residential",
-        },
+          id: "2",          name: "Commercial Owner",          handle: "@local_business",          testimonial: "Fast response time and solved our electrical issues immediately. Very professional.",          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg",          imageAlt: "experienced electrician expert residential"},
         {
-          id: "3",
-          name: "Industrial Client",
-          handle: "@factory_mgr",
-          testimonial: "The expertise demonstrated was top notch. Definitely our go-to electrician now.",
-          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg?_wi=2",
-          imageAlt: "electrician tools background industrial",
-        },
+          id: "3",          name: "Industrial Client",          handle: "@factory_mgr",          testimonial: "The expertise demonstrated was top notch. Definitely our go-to electrician now.",          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg",          imageAlt: "electrician tools background industrial"},
         {
-          id: "4",
-          name: "Home Owner",
-          handle: "@happy_homeowner",
-          testimonial: "Efficient, modern tools, and great communication. A 5-star experience.",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=4",
-          imageAlt: "professional electrician working on wires",
-        },
+          id: "4",          name: "Home Owner",          handle: "@happy_homeowner",          testimonial: "Efficient, modern tools, and great communication. A 5-star experience.",          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg",          imageAlt: "professional electrician working on wires"},
         {
-          id: "5",
-          name: "Retail Shop Owner",
-          handle: "@local_shop",
-          testimonial: "Great attention to detail and very clean on-site work. Will definitely hire again.",
-          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=4",
-          imageAlt: "experienced electrician expert residential",
-        },
+          id: "5",          name: "Retail Shop Owner",          handle: "@local_shop",          testimonial: "Great attention to detail and very clean on-site work. Will definitely hire again.",          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg",          imageAlt: "experienced electrician expert residential"},
       ]}
       title="Client Feedback"
       description="Consistently providing perfect service to our valued clients."
@@ -177,21 +122,13 @@ export default function LandingPage() {
       description="Ready to discuss your project? Contact us for professional electrical services."
       inputs={[
         {
-          name: "name",
-          type: "text",
-          placeholder: "Your Name",
-        },
+          name: "name",          type: "text",          placeholder: "Your Name"},
         {
-          name: "email",
-          type: "email",
-          placeholder: "Email",
-        },
+          name: "email",          type: "email",          placeholder: "Email"},
       ]}
       textarea={{
-        name: "message",
-        placeholder: "Your message here...",
-      }}
-      imageSrc="http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg?_wi=3"
+        name: "message",        placeholder: "Your message here..."}}
+      imageSrc="http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg"
       mediaAnimation="slide-up"
     />
   </div>
@@ -200,30 +137,21 @@ export default function LandingPage() {
       <FooterBaseReveal
       columns={[
         {
-          title: "About",
-          items: [
+          title: "About",          items: [
             {
-              label: "Our Story",
-              href: "#about",
-            },
+              label: "Our Story",              href: "#about"},
           ],
         },
         {
-          title: "Services",
-          items: [
+          title: "Services",          items: [
             {
-              label: "Electrician Repairs",
-              href: "#services",
-            },
+              label: "Electrician Repairs",              href: "#services"},
           ],
         },
         {
-          title: "Location",
-          items: [
+          title: "Location",          items: [
             {
-              label: "81147 Indio Blvd, Indio, CA",
-              href: "#",
-            },
+              label: "81147 Indio Blvd, Indio, CA",              href: "#"},
           ],
         },
       ]}

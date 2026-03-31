@@ -59,7 +59,7 @@ export default function LandingPage() {
           href: "tel:2092433832",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=1"
       imageAlt="Professional electrician services"
     />
   </div>
@@ -79,7 +79,7 @@ export default function LandingPage() {
           title: "Service Mindset",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=1"
       imageAlt="Expert electrician team"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
@@ -95,21 +95,21 @@ export default function LandingPage() {
           title: "Installations",
           description: "High-quality electrical wiring and appliance installations for homes and offices.",
           buttonIcon: "Zap",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=2",
           imageAlt: "professional electrician working on wires",
         },
         {
           title: "Troubleshooting",
           description: "Efficient diagnosis and repair of electrical issues using modern diagnostic tools.",
           buttonIcon: "Shield",
-          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=2",
           imageAlt: "experienced electrician expert residential",
         },
         {
           title: "Maintenance",
           description: "Scheduled maintenance programs to ensure long-term system efficiency and safety.",
           buttonIcon: "Award",
-          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg?_wi=1",
           imageAlt: "electrician tools background industrial",
         },
       ]}
@@ -129,7 +129,7 @@ export default function LandingPage() {
           name: "Local Resident",
           handle: "@indio_client",
           testimonial: "Excellent service and very thorough work. Highly recommended.",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=3",
           imageAlt: "professional electrician working on wires",
         },
         {
@@ -137,7 +137,7 @@ export default function LandingPage() {
           name: "Commercial Owner",
           handle: "@local_business",
           testimonial: "Fast response time and solved our electrical issues immediately. Very professional.",
-          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=3",
           imageAlt: "experienced electrician expert residential",
         },
         {
@@ -145,7 +145,7 @@ export default function LandingPage() {
           name: "Industrial Client",
           handle: "@factory_mgr",
           testimonial: "The expertise demonstrated was top notch. Definitely our go-to electrician now.",
-          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg?_wi=2",
           imageAlt: "electrician tools background industrial",
         },
         {
@@ -153,7 +153,7 @@ export default function LandingPage() {
           name: "Home Owner",
           handle: "@happy_homeowner",
           testimonial: "Efficient, modern tools, and great communication. A 5-star experience.",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=4",
           imageAlt: "professional electrician working on wires",
         },
         {
@@ -161,7 +161,7 @@ export default function LandingPage() {
           name: "Retail Shop Owner",
           handle: "@local_shop",
           testimonial: "Great attention to detail and very clean on-site work. Will definitely hire again.",
-          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=4",
           imageAlt: "experienced electrician expert residential",
         },
       ]}
@@ -191,7 +191,7 @@ export default function LandingPage() {
         name: "message",
         placeholder: "Your message here...",
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg?_wi=3"
       mediaAnimation="slide-up"
     />
   </div>

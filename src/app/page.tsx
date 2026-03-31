@@ -50,7 +50,7 @@ export default function LandingPage() {
         {
           text: "Call Now (209) 243-3832",          href: "tel:2092433832"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=1"
       imageAlt="Professional electrician services"
     />
   </div>
@@ -66,7 +66,7 @@ export default function LandingPage() {
         {
           value: "24/7",          title: "Service Mindset"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=1"
       imageAlt="Expert electrician team"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
@@ -80,13 +80,13 @@ export default function LandingPage() {
       features={[
         {
           title: "Installations",          description: "High-quality electrical wiring and appliance installations for homes and offices.",          buttonIcon: Zap,
-          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg",          imageAlt: "professional electrician working on wires"},
+          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=2",          imageAlt: "professional electrician working on wires"},
         {
           title: "Troubleshooting",          description: "Efficient diagnosis and repair of electrical issues using modern diagnostic tools.",          buttonIcon: Shield,
-          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg",          imageAlt: "experienced electrician expert residential"},
+          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=2",          imageAlt: "experienced electrician expert residential"},
         {
           title: "Maintenance",          description: "Scheduled maintenance programs to ensure long-term system efficiency and safety.",          buttonIcon: Award,
-          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg",          imageAlt: "electrician tools background industrial"},
+          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg?_wi=1",          imageAlt: "electrician tools background industrial"},
       ]}
       title="Our Electrical Services"
       description="Comprehensive electrical solutions tailored to your unique requirements."
@@ -100,15 +100,15 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "1",          name: "Local Resident",          handle: "@indio_client",          testimonial: "Excellent service and very thorough work. Highly recommended.",          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg",          imageAlt: "professional electrician working on wires"},
+          id: "1",          name: "Local Resident",          handle: "@indio_client",          testimonial: "Excellent service and very thorough work. Highly recommended.",          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=3",          imageAlt: "professional electrician working on wires"},
         {
-          id: "2",          name: "Commercial Owner",          handle: "@local_business",          testimonial: "Fast response time and solved our electrical issues immediately. Very professional.",          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg",          imageAlt: "experienced electrician expert residential"},
+          id: "2",          name: "Commercial Owner",          handle: "@local_business",          testimonial: "Fast response time and solved our electrical issues immediately. Very professional.",          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=3",          imageAlt: "experienced electrician expert residential"},
         {
-          id: "3",          name: "Industrial Client",          handle: "@factory_mgr",          testimonial: "The expertise demonstrated was top notch. Definitely our go-to electrician now.",          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg",          imageAlt: "electrician tools background industrial"},
+          id: "3",          name: "Industrial Client",          handle: "@factory_mgr",          testimonial: "The expertise demonstrated was top notch. Definitely our go-to electrician now.",          imageSrc: "http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg?_wi=2",          imageAlt: "electrician tools background industrial"},
         {
-          id: "4",          name: "Home Owner",          handle: "@happy_homeowner",          testimonial: "Efficient, modern tools, and great communication. A 5-star experience.",          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg",          imageAlt: "professional electrician working on wires"},
+          id: "4",          name: "Home Owner",          handle: "@happy_homeowner",          testimonial: "Efficient, modern tools, and great communication. A 5-star experience.",          imageSrc: "http://img.b2bpic.net/free-photo/male-electrician-works-switchboard-with-electrical-connecting-cable_169016-53065.jpg?_wi=4",          imageAlt: "professional electrician working on wires"},
         {
-          id: "5",          name: "Retail Shop Owner",          handle: "@local_shop",          testimonial: "Great attention to detail and very clean on-site work. Will definitely hire again.",          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg",          imageAlt: "experienced electrician expert residential"},
+          id: "5",          name: "Retail Shop Owner",          handle: "@local_shop",          testimonial: "Great attention to detail and very clean on-site work. Will definitely hire again.",          imageSrc: "http://img.b2bpic.net/free-photo/electrician-wiring-panel-electrical-installation-work-cable-connection_169016-68356.jpg?_wi=4",          imageAlt: "experienced electrician expert residential"},
       ]}
       title="Client Feedback"
       description="Consistently providing perfect service to our valued clients."
@@ -128,7 +128,7 @@ export default function LandingPage() {
       ]}
       textarea={{
         name: "message",        placeholder: "Your message here..."}}
-      imageSrc="http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/manager-auto-repair-shop-talking-cell-phone-office_637285-9312.jpg?_wi=3"
       mediaAnimation="slide-up"
     />
   </div>
